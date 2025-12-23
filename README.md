@@ -6,3 +6,4 @@ Features:
 - 2000 most common Swedish words with flashcards
 - AI-generated example sentences
 - AI-powered writing evaluation# svensk-lara
+# svensk-lara
